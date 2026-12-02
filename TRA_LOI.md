@@ -25,6 +25,7 @@ Việc tách hai state giúp phân biệt nội dung đang nhập với nội du
 Một tình huống không hợp lệ là người dùng chỉ nhập dấu cách hoặc để trống ô nhập rồi nhấn “Lưu”.
 
 Ứng dụng dùng trim() để loại bỏ khoảng trắng ở đầu và cuối chuỗi. Nếu kết quả là chuỗi rỗng ('') thì không lưu và không ghi đè nội dung cũ. Ví dụ, chuỗi gồm nhiều dấu cách sau khi gọi trim() sẽ trở thành chuỗi rỗng.
+
 PHẦN 2. LẬP TRÌNH ỨNG DỤNG
 Ứng dụng được viết trong App.js bằng React Native. Các thành phần giao diện sử dụng gồm View, Text, TextInput và Pressable. Hai state inputText và savedText được quản lý bằng useState.
 
