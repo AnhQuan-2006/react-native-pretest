@@ -9,15 +9,18 @@ Kết quả giao diện cần hiển thị:
 - Hai nút “Lưu” và “Xóa”.
 - Một vùng Text để hiển thị nội dung đã lưu.
 - Khi chưa có nội dung được lưu, hiển thị thông báo “Chưa lưu nội dung”.
+- 
 1.2. Nêu ít nhất hai giá trị state cần quản lý và vai trò của mỗi state
 Ứng dụng sử dụng useState để quản lý hai giá trị:
 - inputText: lưu nội dung người dùng đang nhập trong TextInput. Giá trị được cập nhật khi người dùng thay đổi nội dung.
 - savedText: lưu nội dung đã được xác nhận bằng nút “Lưu” và được dùng để hiển thị kết quả.
 Việc tách hai state giúp phân biệt nội dung đang nhập với nội dung đã lưu.
+
 1.3. Mô tả luồng xử lý khi nhập, nhấn Lưu và nhấn Xóa
 - Khi nhập: Người dùng nhập nội dung vào TextInput. onChangeText cập nhật giá trị inputText.
 - Khi nhấn Lưu: Ứng dụng lấy nội dung từ inputText và dùng trim() để loại bỏ khoảng trắng ở đầu và cuối. Nếu nội dung sau khi xử lý không rỗng thì cập nhật savedText. Nếu nội dung rỗng thì không cập nhật, nhờ đó kết quả đã lưu trước đó không bị ghi đè.
 - Khi nhấn Xóa: Ứng dụng đặt inputText và savedText về chuỗi rỗng. Giao diện trở về trạng thái ban đầu và hiển thị “Chưa lưu nội dung”.
+  
 1.4. Chỉ ra một tình huống đầu vào không hợp lệ và cách xử lý
 Một tình huống không hợp lệ là người dùng chỉ nhập dấu cách hoặc để trống ô nhập rồi nhấn “Lưu”.
 
@@ -34,18 +37,23 @@ Các chức năng được triển khai:
 Tệp mã nguồn: App.js (đặt riêng trong repository GitHub).
 
 Link Expo Snack :https://snack.expo.dev/@anhquan2006/ghinhonhanh
+
 PHẦN 3. PHÁT HIỆN VÀ SỬA LỖI
+
 3.1. Xác định dòng có lỗi
 Dòng 6 có lỗi:
 <Button title="Tăng" onPress={increase()} />
+
 3.2. Giải thích hiện tượng có thể xảy ra và nguyên nhân
 increase() là lời gọi hàm trực tiếp. Vì vậy, hàm được thực thi ngay trong quá trình component đang tạo giao diện, thay vì chờ người dùng nhấn nút. Hàm gọi setCount(count + 1), làm state thay đổi và component render lại. Việc gọi hàm ngay trong lúc render có thể tạo vòng lặp cập nhật và dẫn đến lỗi “Too many re-renders”.
 
 Nguyên nhân là onPress cần được truyền tham chiếu hàm để gọi khi có thao tác nhấn, không phải gọi hàm ngay tại vị trí khai báo thuộc tính.
+
 3.3. Viết cách sửa đúng (chỉ phần cần sửa)
 Sửa dòng 6 thành:
 <Button title="Tăng" onPress={increase} />
 Khi đó, hàm increase chỉ được gọi khi người dùng nhấn nút “Tăng”.
+
 PHẦN 4. KIỂM THỬ VÀ GIẢI THÍCH
 Chưa tự điền kết quả quan sát hoặc kết luận Đạt khi chưa thực hiện phép thử. Sau khi chạy ứng dụng, thay “Chưa kiểm chứng” bằng kết quả thực tế.
 
@@ -55,18 +63,21 @@ T1 – Dữ liệu hợp lệ
 - Kết quả mong đợi: Hiển thị Nội dung đã lưu: Hôm nay tôi kiểm tra môn học React Native..
 - Kết quả quan sát: Chưa kiểm chứng.
 - Kết luận: Chưa kiểm chứng.
+  
 T2 – Chuỗi rỗng
 - Dữ liệu / trạng thái ban đầu: Đã lưu  nội dung kiểm tra môn React Native; ô nhập đang trống.
 - Hành động thực hiện: Để ô nhập trống và nhấn “Lưu”.
 - Kết quả mong đợi: Nội dung cũ vẫn được giữ nguyên, không bị ghi đè.
 - Kết quả quan sát: Chưa kiểm chứng.
 - Kết luận: Chưa kiểm chứng.
+  
 T3 – Chuỗi chỉ có khoảng trắng
 - Dữ liệu / trạng thái ban đầu: Đã lưu nội dung kiểm tra môn React Native.
 - Hành động thực hiện: Nhập một số dấu cách vào ô nhập rồi nhấn “Lưu”.
 - Kết quả mong đợi: Nội dung cũ Học React Native vẫn được giữ nguyên, không bị ghi đè.
 - Kết quả quan sát: Chưa kiểm chứng.
 - Kết luận: Chưa kiểm chứng.
+  
 T4 – Thao tác Xóa
 - Dữ liệu / trạng thái ban đầu: Ô nhập có nội dung Tôi đang làm bài kiểm tra môn học React Native và nội dung này đã được lưu.
 - Hành động thực hiện: Nhấn nút “Xóa”.
