@@ -1,5 +1,6 @@
 
 PHẦN 1. PHÂN TÍCH YÊU CẦU
+
 1.1. Xác định dữ liệu đầu vào và kết quả giao diện cần hiển thị
 Dữ liệu đầu vào: Nội dung văn bản do người dùng nhập vào ô TextInput. Nội dung có thể là một ghi chú ngắn, ví dụ: “Hôm nay tôi học React Native”.
 
@@ -9,7 +10,7 @@ Kết quả giao diện cần hiển thị:
 - Hai nút “Lưu” và “Xóa”.
 - Một vùng Text để hiển thị nội dung đã lưu.
 - Khi chưa có nội dung được lưu, hiển thị thông báo “Chưa lưu nội dung”.
-- 
+  
 1.2. Nêu ít nhất hai giá trị state cần quản lý và vai trò của mỗi state
 Ứng dụng sử dụng useState để quản lý hai giá trị:
 - inputText: lưu nội dung người dùng đang nhập trong TextInput. Giá trị được cập nhật khi người dùng thay đổi nội dung.
@@ -26,7 +27,7 @@ Một tình huống không hợp lệ là người dùng chỉ nhập dấu các
 
 Ứng dụng dùng trim() để loại bỏ khoảng trắng ở đầu và cuối chuỗi. Nếu kết quả là chuỗi rỗng ('') thì không lưu và không ghi đè nội dung cũ. Ví dụ, chuỗi gồm nhiều dấu cách sau khi gọi trim() sẽ trở thành chuỗi rỗng.
 
-PHẦN 2. LẬP TRÌNH ỨNG DỤNG
+*PHẦN 2. LẬP TRÌNH ỨNG DỤNG
 Ứng dụng được viết trong App.js bằng React Native. Các thành phần giao diện sử dụng gồm View, Text, TextInput và Pressable. Hai state inputText và savedText được quản lý bằng useState.
 
 Các chức năng được triển khai:
@@ -39,7 +40,7 @@ Tệp mã nguồn: App.js (đặt riêng trong repository GitHub).
 
 Link Expo Snack :https://snack.expo.dev/@anhquan2006/ghinhonhanh
 
-PHẦN 3. PHÁT HIỆN VÀ SỬA LỖI
+*PHẦN 3. PHÁT HIỆN VÀ SỬA LỖI
 
 3.1. Xác định dòng có lỗi
 Dòng 6 có lỗi:
@@ -55,7 +56,7 @@ Sửa dòng 6 thành:
 <Button title="Tăng" onPress={increase} />
 Khi đó, hàm increase chỉ được gọi khi người dùng nhấn nút “Tăng”.
 
-PHẦN 4. KIỂM THỬ VÀ GIẢI THÍCH
+*PHẦN 4. KIỂM THỬ VÀ GIẢI THÍCH
 Chưa tự điền kết quả quan sát hoặc kết luận Đạt khi chưa thực hiện phép thử. Sau khi chạy ứng dụng, thay “Chưa kiểm chứng” bằng kết quả thực tế.
 
 T1 – Dữ liệu hợp lệ
