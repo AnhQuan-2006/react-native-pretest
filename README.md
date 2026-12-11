@@ -26,20 +26,20 @@
 | useState | Quản lý dữ liệu |
 | onPress | Xử lý sự kiện |
 
-## 6. Hình ảnh minh chứng
+## 5. Hình ảnh minh chứng
 
-### 6.1. Giao diện ban đầu
+### 5.1. Giao diện ban đầu
 
 <img width="383" height="444" alt="Giao diện ban đầu" src="https://github.com/user-attachments/assets/f09f255b-d16b-4308-92d9-5d454a41c8e2" />
 
-### 6.2. Sau khi lưu nội dung
+### 5.2. Sau khi lưu nội dung
 
 <img width="383" height="444" alt="Sau khi lưu" src="https://github.com/user-attachments/assets/162cb530-3025-4da7-940b-d56d1091bc8b" />
 
-### 6.3. Sau khi xóa
+### 5.3. Sau khi xóa
 Ứng dụng trở về giao diện ban đầu.
 
-## 7. Kiểm thử
+## 5. Kiểm thử
 
 | Mã | Thao tác | Kết quả mong đợi |
 |---|---|---|
@@ -48,5 +48,3 @@
 | T3 | Nhập dấu cách và Lưu | Không lưu |
 | T4 | Nhấn Xóa | Xóa toàn bộ nội dung |
 
-## 8. Kết luận
-Ứng dụng hoàn thành các chức năng theo yêu cầu, giúp em làm quen với cách sử dụng State, TextInput và Pressable trong React Native.
