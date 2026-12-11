@@ -1,5 +1,5 @@
 
-PHẦN 1. PHÂN TÍCH YÊU CẦU
+*PHẦN 1. PHÂN TÍCH YÊU CẦU
 
 1.1. Xác định dữ liệu đầu vào và kết quả giao diện cần hiển thị
 Dữ liệu đầu vào: Nội dung văn bản do người dùng nhập vào ô TextInput. Nội dung có thể là một ghi chú ngắn, ví dụ: “Hôm nay tôi học React Native”.
